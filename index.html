@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Password Display -->
+      <div class="password-display">
+        <div id="passwordBox" class="password-text placeholder">
+          Random password
+        </div>
+        <button id="copyButton" class="copy-btn">
+          COPY
+          <div id="copyNotification" class="copy-notification">Copied!</div>
+        </button>
+      </div>
+
+      <!-- Settings -->
+      <div class="settings">
+        <div class="char-length">
+          <span class="char-length-label">Password Length</span>
+          <span class="char-length-value" id="lengthValue">8</span>
+        </div>
+        <input
+          type="range"
+          min="4"
+          max="15"
+          value="8"
+          id="lengthSlider"
+          class="slider" />
+
+        <div class="options">
+          <div class="option">
+            <input type="checkbox" id="upperCheck" class="checkbox" />
+            <label for="upperCheck" class="option-label"
+              >Uppercase Letters</label
+            >
+          </div>
+          <div class="option">
+            <input type="checkbox" id="lowerCheck" class="checkbox" />
+            <label for="lowerCheck" class="option-label"
+              >Lowercase Letters</label
+            >
+          </div>
+          <div class="option">
+            <input type="checkbox" id="numberCheck" class="checkbox" />
+            <label for="numberCheck" class="option-label">Numbers</label>
+          </div>
+          <div class="option">
+            <input type="checkbox" id="symbolCheck" class="checkbox" />
+            <label for="symbolCheck" class="option-label">Symbols</label>
+          </div>
+        </div>
+
+        <div class="strength-container">
+          <span class="strength-label">Strength</span>
+          <div class="strength-indicator">
+            <span id="strengthLabel" class="strength-text">TOO WEAK!</span>
+            <div class="strength-bars">
+              <div id="bar1" class="strength-bar"></div>
+              <div id="bar2" class="strength-bar"></div>
+              <div id="bar3" class="strength-bar"></div>
+              <div id="bar4" class="strength-bar"></div>
+            </div>
+          </div>
+        </div>
+
+        <button id="genButton" class="generate-btn">Generate</button>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
